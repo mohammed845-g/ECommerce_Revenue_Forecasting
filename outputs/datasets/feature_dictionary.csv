@@ -1,0 +1,76 @@
+scope,feature,group,description,sets
+monthly,t,calendar,Time index (0 = first modeling period),"calendar_only,compact,full_no_ops,full"
+monthly,year,calendar,year of the target period (known in advance),
+monthly,month,calendar,month of the target period (known in advance),
+monthly,quarter,calendar,quarter of the target period (known in advance),"calendar_only,compact,full_no_ops,full"
+monthly,month_sin,calendar,Cyclical encoding of the period,"calendar_only,compact,full_no_ops,full"
+monthly,month_cos,calendar,Cyclical encoding of the period,"calendar_only,compact,full_no_ops,full"
+monthly,days_in_month,calendar,Calendar structure of the target month,"calendar_only,compact,full_no_ops,full"
+monthly,weekend_days,calendar,Calendar structure of the target month,"calendar_only,compact,full_no_ops,full"
+monthly,weekdays,calendar,Calendar structure of the target month,
+monthly,lag_1,lag,Net Revenue lagged 1 periods,"compact,full_no_ops,full"
+monthly,log_lag_1,lag,log(Net Revenue) lagged 1 periods,"compact,full_no_ops,full"
+monthly,lag_2,lag,Net Revenue lagged 2 periods,"compact,full_no_ops,full"
+monthly,log_lag_2,lag,log(Net Revenue) lagged 2 periods,"full_no_ops,full"
+monthly,lag_3,lag,Net Revenue lagged 3 periods,"compact,full_no_ops,full"
+monthly,log_lag_3,lag,log(Net Revenue) lagged 3 periods,"full_no_ops,full"
+monthly,lag_6,lag,Net Revenue lagged 6 periods,"full_no_ops,full"
+monthly,log_lag_6,lag,log(Net Revenue) lagged 6 periods,"full_no_ops,full"
+monthly,lag_12,lag,Net Revenue lagged 12 periods,"full_no_ops,full"
+monthly,log_lag_12,lag,log(Net Revenue) lagged 12 periods,"full_no_ops,full"
+monthly,ma_3,rolling,Mean of previous 3 periods (shift(1) first),"compact,full_no_ops,full"
+monthly,log_ma_3,rolling,Mean of log(Net Revenue) over previous 3 periods (shift(1) first),"compact,full_no_ops,full"
+monthly,std_3,rolling,Std of previous 3 periods (shift(1) first),"full_no_ops,full"
+monthly,ma_6,rolling,Mean of previous 6 periods (shift(1) first),"full_no_ops,full"
+monthly,log_ma_6,rolling,Mean of log(Net Revenue) over previous 6 periods (shift(1) first),"full_no_ops,full"
+monthly,std_6,rolling,Std of previous 6 periods (shift(1) first),"full_no_ops,full"
+monthly,ma_12,rolling,Mean of previous 12 periods (shift(1) first),"full_no_ops,full"
+monthly,log_ma_12,rolling,Mean of log(Net Revenue) over previous 12 periods (shift(1) first),"full_no_ops,full"
+monthly,std_12,rolling,Std of previous 12 periods (shift(1) first),"full_no_ops,full"
+monthly,mom_lag1,growth,Growth of period t-1 vs t-2,"compact,full_no_ops,full"
+monthly,yoy_lag1,growth,Growth of period t-1 vs t-13 (same month last year),"full_no_ops,full"
+monthly,log_diff_lag1,growth,log growth of period t-1 vs t-2,"compact,full_no_ops,full"
+monthly,momentum3,growth,Mean log growth over the 3 periods before t,"full_no_ops,full"
+monthly,lag1_to_ma3,growth,Last period relative to previous 3-period mean,"full_no_ops,full"
+monthly,net_orders_lag1,operational,net_orders of period t-1 (previous period only),full
+monthly,aov_lag1,operational,aov of period t-1 (previous period only),full
+monthly,active_customers_lag1,operational,active_customers of period t-1 (previous period only),full
+monthly,items_per_order_lag1,operational,items_per_order of period t-1 (previous period only),full
+monthly,new_customer_share_lag1,operational,new_customer_share of period t-1 (previous period only),full
+monthly,cancel_rate_lag1,operational,cancel_rate of period t-1 (previous period only),full
+monthly,return_rate_lag1,operational,return_rate of period t-1 (previous period only),full
+monthly,mix_hhi_lag1,operational,mix_hhi of period t-1 (previous period only),full
+monthly,mix_top3_share_lag1,operational,mix_top3_share of period t-1 (previous period only),full
+weekly,t,calendar,Time index (0 = first modeling period),weekly
+weekly,week_of_year,calendar,week_of_year of the target period (known in advance),
+weekly,woy_sin,calendar,Cyclical encoding of the period,weekly
+weekly,woy_cos,calendar,Cyclical encoding of the period,weekly
+weekly,month,calendar,month of the target period (known in advance),weekly
+weekly,quarter,calendar,quarter of the target period (known in advance),weekly
+weekly,lag_1,lag,Net Revenue lagged 1 periods,weekly
+weekly,log_lag_1,lag,log(Net Revenue) lagged 1 periods,weekly
+weekly,lag_2,lag,Net Revenue lagged 2 periods,weekly
+weekly,log_lag_2,lag,log(Net Revenue) lagged 2 periods,
+weekly,lag_3,lag,Net Revenue lagged 3 periods,weekly
+weekly,log_lag_3,lag,log(Net Revenue) lagged 3 periods,
+weekly,lag_4,lag,Net Revenue lagged 4 periods,weekly
+weekly,log_lag_4,lag,log(Net Revenue) lagged 4 periods,weekly
+weekly,lag_8,lag,Net Revenue lagged 8 periods,weekly
+weekly,log_lag_8,lag,log(Net Revenue) lagged 8 periods,
+weekly,lag_13,lag,Net Revenue lagged 13 periods,weekly
+weekly,log_lag_13,lag,log(Net Revenue) lagged 13 periods,
+weekly,ma_4,rolling,Mean of previous 4 periods (shift(1) first),weekly
+weekly,log_ma_4,rolling,Mean of log(Net Revenue) over previous 4 periods (shift(1) first),weekly
+weekly,ma_8,rolling,Mean of previous 8 periods (shift(1) first),weekly
+weekly,log_ma_8,rolling,Mean of log(Net Revenue) over previous 8 periods (shift(1) first),
+weekly,ma_13,rolling,Mean of previous 13 periods (shift(1) first),weekly
+weekly,log_ma_13,rolling,Mean of log(Net Revenue) over previous 13 periods (shift(1) first),weekly
+weekly,std_4,rolling,Std of previous 4 periods (shift(1) first),
+weekly,std_8,rolling,Std of previous 8 periods (shift(1) first),
+weekly,wow_lag1,growth,Growth of period t-1 vs t-2,weekly
+weekly,log_diff_lag1,growth,log growth of period t-1 vs t-2,weekly
+weekly,net_orders_lag1,operational,net_orders of period t-1 (previous period only),
+weekly,aov_lag1,operational,aov of period t-1 (previous period only),
+weekly,active_customers_lag1,operational,active_customers of period t-1 (previous period only),
+weekly,cancel_rate_lag1,operational,cancel_rate of period t-1 (previous period only),
+weekly,return_rate_lag1,operational,return_rate of period t-1 (previous period only),

@@ -1,0 +1,3 @@
+Dataset,Cleaning_Reason,Records_Before,Records_After,Records_Removed
+financial,Shipped before Created,181759,146694,35065
+order_items,Corresponding invalid financial records,181759,146694,35065

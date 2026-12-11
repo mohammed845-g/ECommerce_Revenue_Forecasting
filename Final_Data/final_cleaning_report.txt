@@ -1,0 +1,44 @@
+=================================================================
+ECOMMERCE FINAL CLEANING REPORT
+=================================================================
+
+DATASET SUMMARY
+-----------------------------------------------------------------
+orders: 125,226 -> 125,226
+order_items: 181,759 -> 146,694
+inventory: 490,705 -> 490,705
+products: 29,120 -> 29,120
+users: 100,000 -> 100,000
+distribution_centers: 10 -> 10
+financial: 181,759 -> 146,694
+
+CLEANING OPERATIONS
+-----------------------------------------------------------------
+financial | Shipped before Created | Removed: 35,065
+order_items | Corresponding invalid financial records | Removed: 35,065
+
+FINAL VALIDATION
+-----------------------------------------------------------------
+orders | Missing PK: 0 | Duplicate PK: 0
+order_items | Missing PK: 0 | Duplicate PK: 0
+inventory | Missing PK: 0 | Duplicate PK: 0
+products | Missing PK: 0 | Duplicate PK: 0
+users | Missing PK: 0 | Duplicate PK: 0
+distribution_centers | Missing PK: 0 | Duplicate PK: 0
+financial | Missing PK: 0 | Duplicate PK: 0
+order_items -> orders: 0 unmatched records
+order_items -> products: 0 unmatched records
+order_items -> users: 0 unmatched records
+order_items -> inventory: 0 unmatched records
+financial -> orders: 0 unmatched records
+financial -> inventory: 0 unmatched records
+Incorrect Gross Profit Calculations: 0
+Delivered Before Shipped: 0
+Returned Before Delivered: 0
+Financial / Order Items ID Match: True
+Financial Records: 146,694
+Order Items Records: 146,694
+
+=================================================================
+FINAL CLEANING COMPLETED
+=================================================================

@@ -1,0 +1,11 @@
+item,amount
+Gross Sales - all rows,8730907.029380415
+(-) rows without created_at,-267749.1004039049
+= Gross Sales - dated,8463157.92897651
+(-) Cancelled,-1563121.5618883558
+(-) Returned,-740792.8409075737
+= Net Revenue - dated,6159243.52618058
+(-) partial months (outside modeling window),-317336.03033208847
+= Net Revenue - modeling window,5841907.495848492
+   COGS - modeling window,2812001.8276525615
+   Gross Profit - modeling window,3029905.6681959303

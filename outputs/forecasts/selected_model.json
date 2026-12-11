@@ -1,0 +1,21 @@
+{
+  "selected_model": "ens_drift_ridge_gb",
+  "reason": "Passed the acceptance rule; lowest CV MAPE at h1-12 among accepted candidates.",
+  "benchmark_model": "drift_log12_cal",
+  "best_candidate": "ens_drift_ridge_gb",
+  "is_baseline": false,
+  "cv": {
+    "min_train": 24,
+    "horizon": 12,
+    "n_cv_months": 53
+  },
+  "acceptance_rule": {
+    "min_relative_MAPE_improvement_%": 10,
+    "min_fold_win_rate_%": 60,
+    "groups_required": [
+      "h1-6",
+      "h1-12"
+    ],
+    "note": "A model is accepted only if, on the CV, it beats the best baseline MAPE by >=10% (relative) AND wins in >=60% of folds for both h1-6 and h1-12, and its |Bias_%| is not worse than the baseline's by more than 2 pp. Otherwise choose the simplest baseline."
+  }
+}

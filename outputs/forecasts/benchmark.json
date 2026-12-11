@@ -1,0 +1,54 @@
+{
+  "benchmark": {
+    "h1": {
+      "best_baseline": "drift_log12_cal",
+      "MAPE": 5.17,
+      "MAE": 5040.0,
+      "RMSE": 6322.3,
+      "Bias_%": 0.18,
+      "fold_MAPE_std": 4.82,
+      "folds": 29
+    },
+    "h1-3": {
+      "best_baseline": "drift_log12_cal",
+      "MAPE": 5.68,
+      "MAE": 5452.7,
+      "RMSE": 6767.1,
+      "Bias_%": 0.9,
+      "fold_MAPE_std": 4.86,
+      "folds": 27
+    },
+    "h1-6": {
+      "best_baseline": "drift_log12_cal",
+      "MAPE": 7.26,
+      "MAE": 7157.1,
+      "RMSE": 9172.5,
+      "Bias_%": 1.27,
+      "fold_MAPE_std": 6.25,
+      "folds": 24
+    },
+    "h1-12": {
+      "best_baseline": "drift_log12_cal",
+      "MAPE": 11.05,
+      "MAE": 11211.0,
+      "RMSE": 15684.5,
+      "Bias_%": 2.69,
+      "fold_MAPE_std": 9.91,
+      "folds": 18
+    }
+  },
+  "acceptance_rule": {
+    "min_relative_MAPE_improvement_%": 10,
+    "min_fold_win_rate_%": 60,
+    "groups_required": [
+      "h1-6",
+      "h1-12"
+    ],
+    "note": "A model is accepted only if, on the CV, it beats the best baseline MAPE by >=10% (relative) AND wins in >=60% of folds for both h1-6 and h1-12, and its |Bias_%| is not worse than the baseline's by more than 2 pp. Otherwise choose the simplest baseline."
+  },
+  "cv": {
+    "min_train": 24,
+    "horizon": 12,
+    "n_cv_months": 53
+  }
+}

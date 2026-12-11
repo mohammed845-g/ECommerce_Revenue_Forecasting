@@ -1,0 +1,18 @@
+kpi,value,unit,note
+Net Revenue (modeling window),5841907.495848492,$,
+Gross Profit (modeling window),3029905.6681959303,$,
+Gross Margin,51.865005913721,%,
+Cost Ratio (COGS / Net Revenue),0.48134994086279004,ratio,
+Net Revenue 2023,2962517.382744368,$,
+Revenue CAGR (full years),88.9151941100337,%,
+Latest TTM Net Revenue,2962517.382744368,$,as of 2023-12
+Latest month YoY,164.69210709133623,%,2023-12
+Customers with net purchase (window),59030.0,count,
+Repeat customer rate,28.23818397425038,%,
+Avg net revenue per customer,98.96506006858363,$,
+"Avg order value (AOV, window)",72.07070857717304,$,
+Avg items per net order,1.2112931481161637,items,
+Cancellation rate (value),18.47194199843674,%,
+Return rate (value),8.760940681767115,%,
+Net-to-Gross ratio,72.76711731979614,%,
+Net Revenue impact of +1pp return rate,-80282.24438484405,$,over the modeling window

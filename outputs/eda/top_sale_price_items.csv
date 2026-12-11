@@ -1,0 +1,11 @@
+id,product_name,category,sale_price,unit_cost,status
+114349,Alpha Industries Rip Stop Short,Shorts,999.0,482.51699907705193,Cancelled
+149459,Alpha Industries Rip Stop Short,Shorts,999.0,482.51699907705193,Cancelled
+37188,Darla,Outerwear & Coats,999.0,404.5950011909008,Complete
+41201,Alpha Industries Rip Stop Short,Shorts,999.0,482.51699907705193,Complete
+35807,Darla,Outerwear & Coats,999.0,404.5950011909008,Processing
+51581,Alpha Industries Rip Stop Short,Shorts,999.0,482.51699907705193,Processing
+9674,Darla,Outerwear & Coats,999.0,404.5950011909008,Returned
+106577,Darla,Outerwear & Coats,999.0,404.5950011909008,Shipped
+143759,Darla,Outerwear & Coats,999.0,404.5950011909008,Shipped
+9735,Woolrich Arctic Parka DF,Outerwear & Coats,990.0,478.17000277340406,Complete

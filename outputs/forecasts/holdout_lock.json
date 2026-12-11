@@ -1,0 +1,9 @@
+{
+  "evaluated_at": "2026-12-11T15:05:39",
+  "models": [
+    "ens_drift_ridge_gb",
+    "drift_log12_cal",
+    "naive_cal"
+  ],
+  "selected": "ens_drift_ridge_gb"
+}

@@ -1,0 +1,31 @@
+{
+  "selected_model": "ens_drift_ridge_gb",
+  "last_training_month": "2023-12",
+  "forecast_start": "2024-01",
+  "next_month": {
+    "forecast": 452404.9261970823,
+    "lower_80": 413029.3606478309,
+    "upper_80": 486570.2105552468,
+    "cv_folds": 30,
+    "cv_ratio_min": 0.8336948016117488,
+    "cv_ratio_max": 1.1192804893411843
+  },
+  "next_quarter": {
+    "forecast": 1391972.5928425833,
+    "lower_80": 1304361.919372032,
+    "upper_80": 1486169.2303203794,
+    "cv_folds": 28,
+    "cv_ratio_min": 0.8443755894086754,
+    "cv_ratio_max": 1.1283952308771676
+  },
+  "next_12_months": {
+    "forecast": 7452182.21709143,
+    "lower_80": 6148213.574902162,
+    "upper_80": 8127679.44567259,
+    "cv_folds": 18,
+    "cv_ratio_min": 0.7634513688097789,
+    "cv_ratio_max": 1.102752509633451
+  },
+  "actual_2023": 2962517.382744368,
+  "implied_growth_vs_2023_%": 151.54897859832977
+}
