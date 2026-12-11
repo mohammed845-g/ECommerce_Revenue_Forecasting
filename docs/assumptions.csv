@@ -1,0 +1,8 @@
+assumption,value,source,rationale
+Revenue model,ens_drift_ridge_gb,outputs/forecasts/selected_model.json,Selected by expanding-window CV rule.
+Revenue scenarios,Monthly 80% prediction interval,outputs/forecasts/forecast_next12.csv,Empirical interval; calibration is indicative.
+Revenue adjustments,"{""base"": 0.0, ""optimistic"": 0.0, ""pessimistic"": 0.0}",config/budget.json,Zero absent supported business assumptions.
+COGS ratio quantiles,P10=0.4768; P50=0.4814; P90=0.4854,outputs/datasets/monthly_financials.csv; complete months,Empirical monthly cost ratio distribution.
+Revenue policy,Net revenue and matching COGS,docs/revenue_policy.md,Consistent with documented recognition policy.
+Backtest design,Forecast Jan-Dec 2023 using data through Dec 2022,Complete monthly financials,No backtest-year outcomes enter model fitting.
+Limitations,Synthetic series; single six-month holdout; weak interval coverage,outputs/forecasts/Final_Forecast_Report.md,"Planning estimates, not approved commitments."

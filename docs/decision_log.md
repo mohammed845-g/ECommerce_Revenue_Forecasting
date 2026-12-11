@@ -83,3 +83,21 @@
 | Holdout | Scored once: ens_drift_ridge_gb, drift_log12_cal, naive_cal (locked in holdout_lock.json) | Roadmap 7.1 |
 | Final model | ens_drift_ridge_gb, refit on all 59 months | Selected by CV acceptance rule |
 | Intervals | Empirical quantiles of the model's CV log-errors by horizon; sums via fold-level actual/forecast ratios | No distributional assumption; small samples -> indicative |
+
+## Phase 8 - Budget planning (2026-12-11)
+
+| Topic | Decision | Reason |
+|---|---|---|
+| Budget year | 2024; base equals forecast with no discretionary uplift | No approved growth target supplied |
+| Scenarios | Forecast 80% revenue bounds and historical COGS ratio P10/P50/P90 | Evidence-based inputs |
+| Backtest | 2023 forecast using prior data only | No historical approved budget exists |
+| Return stress | No added deduction | Target is already Net Revenue; avoids double-counting |
+
+## Phase 8 - Budget planning (2026-12-11)
+
+| Topic | Decision | Reason |
+|---|---|---|
+| Budget year | 2024; base equals forecast with no discretionary uplift | No approved growth target supplied |
+| Scenarios | Forecast 80% revenue bounds and historical COGS ratio P10/P50/P90 | Evidence-based inputs |
+| Backtest | 2023 forecast using prior data only | No historical approved budget exists |
+| Return stress | No added deduction | Target is already Net Revenue; avoids double-counting |
